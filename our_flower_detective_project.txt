@@ -1,0 +1,9 @@
+1. Csv data (150 flowers data) (Setosa 50 rows - versicolor 50 rows - Virginca 50 rows)
+2. Features + Target (Label) (Species)
+3. Train/ Test split
+4. Algorithm Random Forest
+5. Streamlit Input
+6. Prediction
+7. Run Project on local 
+8. Deploy on Github
+9. Diploy on Live Environment
